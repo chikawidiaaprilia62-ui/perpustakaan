@@ -1,0 +1,153 @@
+/* === GLOBAL === */
+body {
+  font-family: Arial, sans-serif;
+  background: #6b76ac; 
+  margin: 0;
+  padding: 0;
+  color: #4a4a4a; /* Ganti dari default ke abu-abu tua agar lebih lembut tapi terbaca */
+}
+
+.container {
+  width: 80%;
+  margin: 40px auto;
+  background: #9cc0f0;
+  padding: 25px;
+  border-radius: 12px;
+  border: 2px solid#6179e2;
+  box-shadow: 0px 4px 10px rgba(5, 5, 5, 0.3);
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #7082a5;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* === TABLE STYLE === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+table th {
+  background: #ffb6c1;
+  color: #5d2a3a; /* Ganti dari putih ke cokelat mawar tua */
+  padding: 12px;
+  text-align: left;
+}
+
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #f7c6d6;
+  color: #4a4a4a;
+}
+
+/* Hover row */
+table tr:hover {
+  background: #fff0f6;
+}
+
+/* === LINK BUTTONS === */
+a {
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333; /* Teks link default hitam/abu tua */
+}
+
+/* Edit = soft purple */
+a[href*="edit"] {
+  background: #c084bc;
+  color: #2e1a2c; /* Teks ungu tua gelap */
+}
+
+/* Hapus = cute red-pink */
+a[href*="hapus"] {
+  background: #e5738a;
+  color: #4d1a24; /* Teks merah tua gelap */
+}
+
+a:hover {
+  opacity: 0.85;
+}
+
+/* === ADD BUTTON === */
+.btn-container {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.btn-container input {
+  padding: 10px 20px;
+  background: #ff9db5;
+  border: none;
+  color: #5d2a3a; /* Teks tombol simpan jadi cokelat tua */
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0px 2px 5px rgba(255, 105, 135, 0.4);
+}
+
+.btn-container input:hover {
+  background: #ff85a3;
+}
+
+/* === BABY PINK FORM PAGE === */
+.form-container {
+  width: 40%;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  border: 2px solid #f7c5d8;
+  box-shadow: 0px 4px 10px rgba(255, 182, 193, 0.4);
+}
+
+/* Label */
+.form-container label {
+  font-size: 16px;
+  font-weight: bold;
+  color: #c24f74;
+}
+
+/* Input Box */
+.form-container input[type="text"],
+.form-container input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 18px 0;
+  border-radius: 8px;
+  border: 1px solid #f1b6c9;
+  background: #fff0f6;
+  font-size: 15px;
+  color: #4a4a4a; /* Teks di dalam input */
+  outline: none;
+}
+
+/* Simpan Button */
+.btn-submit {
+  padding: 10px 22px;
+  background: #ff8db7;
+  color: #5d2a3a !important; /* Teks gelap */
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+/* Link Kembali */
+.btn-back {
+  margin-left: 10px;
+  padding: 10px 20px;
+  background: #c084bc;
+  color: #2e1a2c !important; /* Teks ungu gelap */
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+}
